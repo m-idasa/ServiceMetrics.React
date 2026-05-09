@@ -1,0 +1,162 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@font-face {
+
+  font-family: Vazir;
+  src: url("./fonts/ttf/Vazirmatn-Light.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+#root{
+  font-family: Vazir !important;
+}
+
+Button{
+  font-family: Vazir !important;
+}
+
+InputLabel{
+  font-family: Vazir !important;
+}
+
+MenuItem{
+  font-family: Vazir !important;
+}
+
+div{
+  font-family: Vazir !important;
+}
+
+label{
+  font-family: Vazir !important;
+}
+
+span{
+  font-family: Vazir !important;
+  text-align: right !important;
+}
+
+ul{
+  font-family: Vazir !important;
+}
+
+li{
+  font-family: Vazir !important;
+}
+
+text{
+  font-family: Vazir !important;
+  text-align: right !important;
+}
+
+.MuiAlert-root{
+  direction: rtl !important;
+}
+
+.MuiListItem-root, .MuiList-root, .MuiListItemText-root{
+  direction: rtl !important;
+  font-family: Vazir !important;
+  text-align: right !important;
+
+}
+
+.MuiBox-root{
+  font-family: Vazir !important;
+  text-align: right !important;
+
+}
+
+.MuiPopper-root{
+  text-align: right !important;
+  direction: rtl !important;
+}
+
+.MuiGrid-root{
+  height: 200 !important;
+}
+
+
+.MuiAreaElement-root{
+  stroke: rgb(43, 43, 253) !important;
+  fill: #aac0f3 !important;
+  stroke-width: 0.5 !important;
+}
+
+.MuiMarkElement-root{
+  fill: white !important;
+  stroke: rgb(43, 43, 253) !important;
+  stroke-width: 2 !important;
+}
+
+.MuiLineElement-root{
+  stroke: rgb(43, 43, 253) !important;
+
+  stroke-width: 2 !important;
+  /*fill: #3e479a !important;*/
+}
+
+
+/* Inline #209 | http://localhost:3000/ */
+
+.css-1x2wln8-MuiChartsAxis-root-MuiChartsXAxis-root .MuiChartsAxis-line {
+  /* stroke: rgba(0, 0, 0, 0.87); */
+  /* stroke-width: 1; */
+  stroke: rgba(106, 101, 101, 0.87) !important;
+  stroke-width: 2 !important;
+}
+
+
+/* Inline #214 | http://localhost:3000/ */
+
+.css-175e1i1-MuiChartsAxis-root-MuiChartsYAxis-root .MuiChartsAxis-line {
+  /* stroke: rgba(0, 0, 0, 0.87); */
+  /* stroke-width: 1; */
+  stroke: rgba(85, 83, 83, 0.87) !important;
+  stroke-width: 2 !important;
+}
+
+button[aria-selected="false"]{
+  color: white;
+  opacity: 0.6;
+}
+
+.css-5d9yge-MuiResponsiveChart-container{
+  width: 700px !important;
+}
